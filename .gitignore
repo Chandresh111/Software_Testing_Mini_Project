@@ -1,0 +1,22 @@
+# Maven build output
+target/
+
+# Generated test outputs (reports, screenshots, logs)
+test-output/
+*.log
+
+# macOS & OS files
+.DS_Store
+Thumbs.db
+
+# IDE / editor files
+.idea/
+*.iml
+.vscode/
+.settings/
+.classpath
+.project
+.github/modernize/
+
+# Compiled Java classes
+*.class
